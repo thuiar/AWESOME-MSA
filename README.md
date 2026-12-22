@@ -19,6 +19,7 @@
 - [Multimodal-Sentiment-Analysis](https://github.com/soujanyaporia/multimodal-sentiment-analysis)
 - [awesome-sentiment-analysis](https://github.com/xiamx/awesome-sentiment-analysis)
 - [awesome-nlp-sentiment-analysis](https://github.com/haiker2011/awesome-nlp-sentiment-analysis)
+- [Awesome-MLLM-MSA](https://github.com/MMAC-Framework/Awesome-MLLM-MSA) - maintained successor focused on LLM/MLLM-era MSA, protocol-separated leaderboards, datasets, and machine-readable paper metadata.
 
 ## Related Courses
 - [CMU 11-777, Advanced Multimodal Machine Learning](https://piazza.com/cmu/fall2018/11777/resources)
